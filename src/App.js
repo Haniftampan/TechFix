@@ -94,7 +94,7 @@ export default function ComputerRepairWebsite() {
 						<div className="flex items-center">
 							<Monitor className="w-8 h-8 text-blue-600" />
 							<span className="ml-2 text-xl font-bold text-gray-800">
-								TechFix Computer
+								SoftFixer
 							</span>
 						</div>
 
@@ -242,9 +242,8 @@ export default function ComputerRepairWebsite() {
 								Tentang Kami
 							</h2>
 							<p className="text-gray-600 mb-4 text-lg">
-								TechFix Computer adalah penyedia jasa service dan instal ulang
-								komputer terpercaya dengan pengalaman lebih dari 5 tahun di
-								bidangnya.
+								SoftFixer adalah penyedia jasa service dan instal ulang
+								komputer terpercaya.
 							</p>
 							<p className="text-gray-600 mb-4 text-lg">
 								Kami melayani dengan profesional, cepat, dan memberikan hasil
@@ -381,7 +380,7 @@ export default function ComputerRepairWebsite() {
 										<div>
 											<p className="font-semibold">Alamat</p>
 											<p className="text-gray-600">
-												Jl. Teknologi No. 123, Surabaya, Jawa Timur
+												SMK Antartika 2 Sidoarjo 
 											</p>
 										</div>
 									</div>
@@ -392,8 +391,8 @@ export default function ComputerRepairWebsite() {
 								<h3 className="text-xl font-semibold mb-4">Jam Operasional</h3>
 								<div className="space-y-2">
 									<p>Senin - Jumat: 08.00 - 20.00</p>
-									<p>Sabtu: 08.00 - 17.00</p>
-									<p>Minggu: 10.00 - 15.00</p>
+									<p>Sabtu: Libur </p>
+									<p>Minggu: Libur</p>
 								</div>
 							</div>
 						</div>
@@ -406,13 +405,13 @@ export default function ComputerRepairWebsite() {
 				<div className="max-w-7xl mx-auto text-center">
 					<div className="flex items-center justify-center mb-4">
 						<Monitor className="w-8 h-8 text-blue-400" />
-						<span className="ml-2 text-xl font-bold">TechFix Computer</span>
+						<span className="ml-2 text-xl font-bold">SoftFixer</span>
 					</div>
 					<p className="text-gray-400 mb-4">
 						Solusi terpercaya untuk semua kebutuhan komputer Anda
 					</p>
 					<p className="text-gray-500 text-sm">
-						&copy; 2024 TechFix Computer. All rights reserved.
+						&copy; 2025 SoftFixer. All rights reserved.
 					</p>
 				</div>
 			</footer>
