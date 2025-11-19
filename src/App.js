@@ -242,8 +242,8 @@ export default function ComputerRepairWebsite() {
 								Tentang Kami
 							</h2>
 							<p className="text-gray-600 mb-4 text-lg">
-								SoftFixer adalah penyedia jasa service dan instal ulang
-								komputer terpercaya.
+								SoftFixer adalah penyedia jasa service dan instal ulang komputer
+								terpercaya.
 							</p>
 							<p className="text-gray-600 mb-4 text-lg">
 								Kami melayani dengan profesional, cepat, dan memberikan hasil
@@ -365,23 +365,21 @@ export default function ComputerRepairWebsite() {
 										<Phone className="w-6 h-6 text-blue-600 mr-4 flex-shrink-0" />
 										<div>
 											<p className="font-semibold">Telepon</p>
-											<p className="text-gray-600">+62 812-3456-7890</p>
+											<p className="text-gray-600">+62 851-9491-9373</p>
 										</div>
 									</div>
 									<div className="flex items-start">
 										<Mail className="w-6 h-6 text-blue-600 mr-4 flex-shrink-0" />
 										<div>
 											<p className="font-semibold">Email</p>
-											<p className="text-gray-600">info@techfixcomputer.com</p>
+											<p className="text-gray-600">softfixer@gmail.com</p>
 										</div>
 									</div>
 									<div className="flex items-start">
 										<MapPin className="w-6 h-6 text-blue-600 mr-4 flex-shrink-0" />
 										<div>
 											<p className="font-semibold">Alamat</p>
-											<p className="text-gray-600">
-												SMK Antartika 2 Sidoarjo 
-											</p>
+											<p className="text-gray-600">SMK Antartika 2 Sidoarjo</p>
 										</div>
 									</div>
 								</div>
